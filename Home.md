@@ -13,3 +13,5 @@
 ### Detection
 * 2018 Deepfake Video Vetection Using Recurrent Neural Networks. 
 > This work uses CNN+LSTM and makes use of the inconsistency of the generative video.A simple pipeline model tested on a 300fake+300real self-collected dataset is proposed.Frames are cut to the same number and resized for LSTM. The dataset is too easy as fake videos are collected on the websites and are most likely being produced by out-of-date techniques.Besides,the dataset is small. In conclusion, this method has no practical value, in my point of view.
+* 一种基于双流网络的Deepfake检测技术 2020
+> 原图+噪声流+EfficientNet(http://www.360doc.com/content/19/0918/19/7669533_861835495.shtml) 预测未来研究方向靠谱，压缩率问题，不同压缩率的共存体征提取
