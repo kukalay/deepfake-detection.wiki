@@ -8,7 +8,7 @@
 *  The Emergence of Deepfake Technology:A Review.
 > Rather than a technical review, it is a social review which tends to solve the Deepfake problem on a full range of aspects.
 * State of the Art on: Deepfake Detection.
-> 
+> A simple survey, OK and general.
 ***
 # Detection
 ## Model
